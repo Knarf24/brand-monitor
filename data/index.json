@@ -1,8 +1,8 @@
 {
- "updated": 1795875593,
+ "updated": 1795906359,
  "days": 7,
  "browser_sources": {
-  "news": true,
+  "news": false,
   "gnews": false,
   "reddit": false,
   "hn": true,
@@ -12,10 +12,10 @@
   {
    "name": "Spotify",
    "slug": "spotify",
-   "updated": 1795875429,
+   "updated": 1795906177,
    "mood": 56,
    "verdict": "Liked",
-   "mentions": 189,
+   "mentions": 198,
    "trend": [
     55,
     55,
@@ -24,16 +24,17 @@
     56,
     55,
     55,
+    56,
     56
    ]
   },
   {
    "name": "Netflix",
    "slug": "netflix",
-   "updated": 1795875466,
-   "mood": 55,
+   "updated": 1795906212,
+   "mood": 56,
    "verdict": "Liked",
-   "mentions": 208,
+   "mentions": 206,
    "trend": [
     53,
     54,
@@ -42,14 +43,15 @@
     56,
     56,
     53,
-    55
+    55,
+    56
    ]
   },
   {
    "name": "Tesla",
    "slug": "tesla",
-   "updated": 1795875506,
-   "mood": 54,
+   "updated": 1795906249,
+   "mood": 53,
    "verdict": "Mixed",
    "mentions": 200,
    "trend": [
@@ -60,16 +62,17 @@
     52,
     55,
     54,
-    54
+    54,
+    53
    ]
   },
   {
    "name": "Nike",
    "slug": "nike",
-   "updated": 1795875544,
-   "mood": 53,
-   "verdict": "Mixed",
-   "mentions": 109,
+   "updated": 1795906284,
+   "mood": 55,
+   "verdict": "Liked",
+   "mentions": 10,
    "trend": [
     54,
     53,
@@ -78,16 +81,17 @@
     53,
     53,
     54,
-    53
+    53,
+    55
    ]
   },
   {
    "name": "Starbucks",
    "slug": "starbucks",
-   "updated": 1795875566,
-   "mood": 57,
+   "updated": 1795906318,
+   "mood": 56,
    "verdict": "Liked",
-   "mentions": 177,
+   "mentions": 122,
    "trend": [
     56,
     56,
@@ -96,14 +100,15 @@
     60,
     59,
     58,
-    57
+    57,
+    56
    ]
   },
   {
    "name": "MTN",
    "slug": "mtn",
-   "updated": 1795875585,
-   "mood": 56,
+   "updated": 1795906351,
+   "mood": 58,
    "verdict": "Liked",
    "mentions": 100,
    "trend": [
@@ -114,7 +119,8 @@
     51,
     52,
     57,
-    56
+    56,
+    58
    ]
   }
  ]
