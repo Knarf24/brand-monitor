@@ -5,32 +5,26 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Brand Reputation Monitor</title>
   <meta name="description" content="Type a brand, product or name and see what news sites, Reddit, Hacker News and Mastodon are saying about it, scored by mood. Written in Python, running in your browser.">
-  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>📣</text></svg>">
+  <link rel="icon" href="icon.svg" type="image/svg+xml">
+  <meta name="theme-color" content="#0a2a22">
   <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="theme.css">
 </head>
-<body>
-  <header>
-    <h1>📣 Brand Reputation Monitor</h1>
-    <p class="lead">Small businesses rarely know what people say about them online, and checking every news site
-      and forum by hand takes hours. Type a <b>brand, product or name</b> and this app gathers what
-      <b>news sites, Reddit, Hacker News and Mastodon</b> said about it, <b>scores each mention by mood</b>
-      and tells you what people praise, what they complain about, and whether complaints are rising.</p>
-    <p class="py">🐍 The reading and mood scoring is Python (VADER sentiment) running right here in your browser
-      with Pyodide. No account, no paid services, nothing stored on a server.</p>
-  </header>
-
-  <div id="loading" class="loading slim" role="status">
-    <div class="spinner"></div>
-    <div>
-      <b id="loadText">Starting Python in the background…</b>
-      <div class="small">The first visit downloads Python once (about 10 MB). After that it is saved on this device.</div>
+<body class="lay-c">
+<header id="top" class="hero-c">
+  <div class="hero-in">
+    <a class="brand" href="./"><svg class="logo-mark" viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="9" class="lm-bg"/><path d="M7 17h3.5l2.5-7 4 13 3-9 1.6 3H25" fill="none" class="lm-line" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Brand Reputation Monitor</span></a>
+    <div class="bubbles" aria-hidden="true">
+      <span class="bub p">“Fast delivery, lovely staff!”</span>
+      <span class="bub n">“Waited 40 minutes…”</span>
+      <span class="bub p">“Best update yet”</span>
+      <span class="bub u">“Prices went up again”</span>
     </div>
-  </div>
-
-  <section class="card search">
-    <form id="form" class="row">
-      <input id="name" type="search" placeholder="Brand, product or person, e.g. Spotify" maxlength="60"
-        autocomplete="off" aria-label="Name to check" required>
+    <h1>What is the internet saying about <span class="hl">your brand</span>?</h1>
+    <p class="lead">Type a brand, product or name. News sites, Reddit, Hacker News and Mastodon are read and every mention is scored by mood.</p>
+    <div class="searchpanel">
+      <form id="form" class="row searchrow">
+      <input id="name" type="search" placeholder="Brand, product or person, e.g. Spotify" maxlength="60" autocomplete="off" aria-label="Name to check" required>
       <select id="days" aria-label="How far back">
         <option value="1">Last 24 hours</option>
         <option value="3">Last 3 days</option>
@@ -38,67 +32,54 @@
         <option value="14">Last 14 days</option>
         <option value="30">Last 30 days</option>
       </select>
-      <button id="go" class="btn primary" type="submit">🔎 Check reputation</button>
+      <button id="go" class="btn primary" type="submit">Check reputation →</button>
     </form>
-    <label class="small opt"><input id="strict" type="checkbox" checked> Only posts that actually name it
+      <label class="small opt"><input id="strict" type="checkbox" checked> Only posts that actually name it
       (turn off for very new or unusual names)</label>
     <div class="small examples">Try: <span id="examples"></span></div>
-    <div id="statuses" class="statuses" hidden></div>
-  </section>
-
+      <div id="statuses" class="statuses" hidden></div>
+    </div>
+    <p class="py">🐍 The reading and mood scoring is Python (VADER sentiment) running right here in your browser with Pyodide. No account, no paid services, nothing stored on a server.</p>
+  </div>
+</header>
+<div class="wrap">
   <div id="message" class="message" hidden></div>
-
   <main id="results" hidden>
     <section class="summary card">
-      <div class="gauge-wrap">
-        <div id="gauge" class="gauge"><span id="moodNum">–</span><small>/100</small></div>
-        <div>
-          <div class="small">Mood score for</div>
+      <div class="gauge-wrap"><div id="gauge" class="gauge"><span id="moodNum">–</span><small>/100</small></div><div class="namebox">
+          <div class="small eyebrow">Mood score for</div>
           <h2 id="rName">–</h2>
           <div id="verdict" class="verdict">–</div>
           <div id="rMeta" class="small"></div>
-        </div>
-      </div>
-      <div>
-        <div class="bar" id="shareBar" aria-label="Share of positive, neutral and negative mentions"></div>
-        <div class="legend small" id="shareLegend"></div>
-        <div id="alerts"></div>
-        <div class="row btns">
-          <button id="csv" class="btn" type="button">⬇️ Download mentions (CSV)</button>
+        </div></div>
+      <div class="sharebox"><div class="bar" id="shareBar" aria-label="Share of positive, neutral and negative mentions"></div>
+        <div class="legend small" id="shareLegend"></div><div id="alerts"></div><div class="row btns">
+          <button id="csv" class="btn" type="button">Download mentions (CSV)</button>
           <button id="share" class="btn" type="button">🔗 Copy link</button>
-        </div>
-      </div>
+        </div></div>
     </section>
-
+    <section class="kpis"><div class="kpi"><div class="k-label">Mentions</div><div class="k-val" id="kMentions">–</div><div class="small" id="kPeriod"></div></div>
+      <div class="kpi"><div class="k-label">Positive</div><div class="k-val pos" id="kPos">–</div><div class="small">of all mentions</div></div>
+      <div class="kpi"><div class="k-label">Complaints</div><div class="k-val neg" id="kNeg">–</div><div class="small">of all mentions</div></div>
+      <div class="kpi"><div class="k-label">Sources answering</div><div class="k-val" id="kSources">–</div><div class="small">news, forums, social</div></div></section>
     <section class="grid2">
-      <div class="card">
-        <h3 id="chartTitle">Mentions and mood per day</h3>
+      <div class="card"><h3 id="chartTitle">Mentions and mood per day</h3>
         <div id="chart" class="chart"></div>
-        <div class="small" id="chartNote">Bars: number of mentions (green praise, red complaints, grey neutral). Line: mood score that day.</div>
-      </div>
-      <div class="card">
-        <h3>Where people talk about it</h3>
-        <table class="sources" id="sourceTable"></table>
-      </div>
+        <div class="small" id="chartNote">Bars: number of mentions (green praise, orange complaints, grey neutral). Line: mood score that day.</div></div>
+      <div class="card"><h3>Where people talk about it</h3>
+        <table class="sources" id="sourceTable"></table></div>
     </section>
-
     <section class="grid2">
-      <div class="card">
-        <h3>👍 Praised for</h3>
+      <div class="card"><h3>👍 Praised for</h3>
         <div id="praiseThemes" class="chips"></div>
         <h4>Most positive mentions</h4>
-        <ul id="praise" class="mlist"></ul>
-      </div>
-      <div class="card">
-        <h3>👎 Complaints about</h3>
+        <ul id="praise" class="mlist"></ul></div>
+      <div class="card"><h3>👎 Complaints about</h3>
         <div id="complaintThemes" class="chips"></div>
         <h4>Most negative mentions</h4>
-        <ul id="critical" class="mlist"></ul>
-      </div>
+        <ul id="critical" class="mlist"></ul></div>
     </section>
-
-    <section class="card wide">
-      <div class="row between">
+    <section class="card wide"><div class="row between">
         <h3>All mentions <span id="allCount" class="small"></span></h3>
         <div class="row">
           <select id="fLabel" aria-label="Filter by mood">
@@ -109,22 +90,18 @@
         </div>
       </div>
       <ul id="all" class="mlist"></ul>
-      <button id="more" class="btn" type="button" hidden>Show more</button>
-    </section>
+      <button id="more" class="btn" type="button" hidden>Show more</button></section>
   </main>
-
-  <section class="card wide">
-    <h3>📈 Tracked brands, checked twice a day</h3>
+  <section id="watch" class="wide">
+    <h3>Tracked brands</h3>
     <p class="small">A scheduled job reads these names every 12 hours (adding Google News, which a web page cannot
-      read directly) and keeps their history, so you can see how the mood changes over weeks.
-      Edit <code>watchlist.json</code> in the repository to track your own.</p>
+      read directly) and keeps their history. Edit <code>watchlist.json</code> in the repository to track your own.</p>
     <div id="tracked" class="tracked"><span class="small">Loading…</span></div>
   </section>
-
-  <section class="card wide">
-    <h3>📋 Score your own text</h3>
+  <section id="pastebox" class="card wide">
+    <h3>Score your own text</h3>
     <p class="small">Got reviews, comments or posts from somewhere this app can't read (X/Twitter, Facebook,
-      Google reviews, emails)? Paste them, <b>one per line</b>, and get the same mood report.</p>
+      Google reviews, emails)? Paste them, <b>one per line</b>, and get the same mood report. Nothing is sent anywhere.</p>
     <textarea id="paste" rows="6" placeholder="The delivery was fast and the staff were lovely!
 Waited 40 minutes and the order was wrong. Not coming back.
 Prices went up again this month."></textarea>
@@ -133,8 +110,7 @@ Prices went up again this month."></textarea>
       <button id="pasteGo" class="btn primary" type="button">Score this text</button>
     </div>
   </section>
-
-  <section class="card wide how">
+  <section id="how" class="card wide how">
     <h3>How it works</h3>
     <ol>
       <li><b>Search.</b> The page asks free public services that allow other websites to read them:
@@ -149,7 +125,7 @@ Prices went up again this month."></textarea>
         mood per source and per day, the words people use when they praise or complain, and an early warning when
         complaints rise or fall in the last 24 hours.</li>
     </ol>
-    <h3>Honest notes</h3>
+    <h4>Honest notes</h4>
     <ul>
       <li><b>X (Twitter) is not included:</b> its API is paid and it blocks free reading. Paste posts into
         "Score your own text" instead. Mastodon is included as a free alternative. Bluesky's search now
@@ -165,7 +141,14 @@ Prices went up again this month."></textarea>
     <p class="small">Combines three GeeksforGeeks Python projects: Twitter Sentiment Analysis, Scraping Reddit and
       Scrape Most Reviewed News. Source code: <a href="https://github.com/Knarf24/brand-monitor">github.com/Knarf24/brand-monitor</a>.</p>
   </section>
-
+</div>
+<div id="loading" class="loading slim" role="status">
+    <div class="spinner"></div>
+    <div>
+      <b id="loadText">Starting Python in the background…</b>
+      <div class="small">The first visit downloads Python once (about 10 MB). After that it is saved on this device.</div>
+    </div>
+  </div>
   <script src="pyodide/pyodide.js"></script>
   <script src="pyfast.js"></script>
   <script src="main.js"></script>
