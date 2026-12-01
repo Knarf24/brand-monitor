@@ -1,5 +1,5 @@
 {
- "updated": 1796058241,
+ "updated": 1796111366,
  "days": 7,
  "browser_sources": {
   "news": true,
@@ -12,10 +12,10 @@
   {
    "name": "Spotify",
    "slug": "spotify",
-   "updated": 1796058060,
-   "mood": 55,
+   "updated": 1796111187,
+   "mood": 57,
    "verdict": "Liked",
-   "mentions": 206,
+   "mentions": 279,
    "trend": [
     55,
     55,
@@ -28,16 +28,17 @@
     56,
     56,
     56,
-    55
+    55,
+    57
    ]
   },
   {
    "name": "Netflix",
    "slug": "netflix",
-   "updated": 1796058109,
-   "mood": 56,
-   "verdict": "Liked",
-   "mentions": 199,
+   "updated": 1796111225,
+   "mood": 54,
+   "verdict": "Mixed",
+   "mentions": 197,
    "trend": [
     53,
     54,
@@ -50,16 +51,17 @@
     56,
     55,
     53,
-    56
+    56,
+    54
    ]
   },
   {
    "name": "Tesla",
    "slug": "tesla",
-   "updated": 1796058152,
-   "mood": 54,
+   "updated": 1796111247,
+   "mood": 53,
    "verdict": "Mixed",
-   "mentions": 205,
+   "mentions": 277,
    "trend": [
     51,
     51,
@@ -72,16 +74,17 @@
     53,
     53,
     52,
-    54
+    54,
+    53
    ]
   },
   {
    "name": "Nike",
    "slug": "nike",
-   "updated": 1796058173,
-   "mood": 56,
+   "updated": 1796111284,
+   "mood": 55,
    "verdict": "Liked",
-   "mentions": 113,
+   "mentions": 112,
    "trend": [
     54,
     53,
@@ -94,16 +97,17 @@
     55,
     55,
     54,
-    56
+    56,
+    55
    ]
   },
   {
    "name": "Starbucks",
    "slug": "starbucks",
-   "updated": 1796058196,
-   "mood": 58,
+   "updated": 1796111321,
+   "mood": 57,
    "verdict": "Liked",
-   "mentions": 188,
+   "mentions": 115,
    "trend": [
     56,
     56,
@@ -116,15 +120,16 @@
     56,
     57,
     57,
-    58
+    58,
+    57
    ]
   },
   {
    "name": "MTN",
    "slug": "mtn",
-   "updated": 1796058233,
-   "mood": 51,
-   "verdict": "Mixed",
+   "updated": 1796111358,
+   "mood": 59,
+   "verdict": "Liked",
    "mentions": 100,
    "trend": [
     54,
@@ -138,7 +143,8 @@
     58,
     57,
     51,
-    51
+    51,
+    59
    ]
   }
  ]
