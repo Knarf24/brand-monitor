@@ -178,6 +178,13 @@ function show(rep, hist) {
   $("shareLegend").innerHTML = `<span><i class="dot positive"></i>Positive ${Math.round(s.positive)}%</span>
     <span><i class="dot neutral"></i>Neutral ${Math.round(s.neutral)}%</span>
     <span><i class="dot negative"></i>Negative ${Math.round(s.negative)}%</span>`;
+  // Summary tiles (only on layouts that have them).
+  const tile = (id, v) => { const el = $(id); if (el) el.textContent = v; };
+  tile("kMentions", rep.mentions_total);
+  tile("kPeriod", rep.days === 1 ? "last 24 hours" : "last " + rep.days + " days");
+  tile("kPos", Math.round(s.positive) + "%");
+  tile("kNeg", Math.round(s.negative) + "%");
+  tile("kSources", `${Object.values(rep.statuses).filter((v) => v.ok).length} of ${Object.keys(rep.statuses).length}`);
   $("alerts").innerHTML = rep.alerts.map((a) => `<div class="alert ${a.startsWith("Good") ? "good" : ""}">${a.startsWith("Good") ? "✅" : "⚠️"} ${esc(a)}</div>`).join("");
 
   if (hist && hist.length > 1) {
@@ -187,7 +194,7 @@ function show(rep, hist) {
       positive: Math.round(h.mentions * h.positive / 100), negative: Math.round(h.mentions * h.negative / 100) })));
   } else {
     $("chartTitle").textContent = "Mentions and mood per day";
-    $("chartNote").textContent = "Bars: number of mentions (green praise, red complaints, grey neutral). Line: mood score that day.";
+    $("chartNote").textContent = "Bars: number of mentions (green praise, orange complaints, grey neutral). Line: mood score that day.";
     $("chart").innerHTML = chart(rep.per_day.map((d) => ({ ...d, date: d.date.slice(5) })));
   }
 
