@@ -1,0 +1,45 @@
+{
+  "schema_version": 1, "diagram_type": "architecture",
+  "meta": { "title": "Brand Monitor: how it works", "output": "brand-monitor.html", "quality_profile": "showcase", "locale": "en", "feedback_links": false,
+    "repository": { "url": "https://github.com/knarf24/brand-monitor", "provider": "github", "link_mode": "web", "revision": "619e95f5b81cb3027eb4eb2860d064c55c22dd5d" } },
+  "layout": { "mode": "auto" },
+  "components": [
+    { "id": "user", "type": "external", "label": "Small business", "sublabel": "types a brand name" },
+    { "id": "page", "type": "frontend", "label": "Web page", "sublabel": "main.js",
+      "explanation": "Asks monitor.py for the search links, fetches each source straight from the browser (15-second limit each), hands the raw replies back to Python for scoring, and draws the mood score, sources, praise and complaints.",
+      "sources": [ { "path": "web/main.js", "line": 15, "end_line": 28, "label": "starts Python" }, { "path": "web/main.js", "line": 77, "end_line": 95, "label": "live check" } ] },
+    { "id": "monitor", "type": "backend", "label": "monitor.py + VADER", "sublabel": "same Python everywhere",
+      "explanation": "plan() builds one search link per source, parse_*() turns each reply into the same mention format, score() rates each mention with the bundled VADER model plus business words, report() sums it up. Runs in Pyodide on the page and in the scheduled job.",
+      "sources": [ { "path": "monitor.py", "line": 1, "end_line": 12 }, { "path": "monitor.py", "line": 65, "end_line": 93, "label": "plan()" }, { "path": "monitor.py", "line": 305, "end_line": 310, "label": "score()" } ] },
+    { "id": "sources", "type": "external", "label": "News + social sources", "sublabel": "GDELT, Reddit, HN, Mastodon",
+      "explanation": "Free public searches. The browser reads GDELT, Reddit, Hacker News and Mastodon; the scheduled job also reads Google News (it has no header allowing other websites). Reddit usually blocks GitHub's servers.",
+      "sources": [ { "path": "monitor.py", "line": 52, "end_line": 53, "label": "browser vs job" }, { "path": "monitor.py", "line": 74, "end_line": 87 } ] },
+    { "id": "cache", "type": "database", "label": "On-device cache", "sublabel": "sw.js + pyfast.js",
+      "sources": [ { "path": "web/sw.js", "line": 1, "end_line": 10 }, { "path": "web/pyfast.js", "line": 1, "end_line": 6 } ] },
+    { "id": "job", "type": "backend", "label": "Watchlist job", "sublabel": "collect.py, twice a day",
+      "explanation": "GitHub Actions runs collect.py --watchlist at 05:17 and 17:17 UTC for every name in watchlist.json, saves each report and its history in data/, commits it and rebuilds the site.",
+      "sources": [ { "path": ".github/workflows/pages.yml", "line": 1, "end_line": 39 }, { "path": "collect.py", "line": 75, "end_line": 102 } ] },
+    { "id": "history", "type": "database", "label": "Mood history", "sublabel": "data/*.json",
+      "sources": [ { "path": "collect.py", "line": 93, "end_line": 101 }, { "path": "web/main.js", "line": 139, "end_line": 139, "label": "read by page" } ] },
+    { "id": "site", "type": "cloud", "label": "GitHub Pages", "sublabel": "built by Actions",
+      "sources": [ { "path": "build_site.sh", "line": 1, "end_line": 15 } ] }
+  ],
+  "boundaries": [
+    { "kind": "region", "label": "Visitor's browser", "wraps": ["page", "cache"] },
+    { "kind": "region", "label": "GitHub Actions", "wraps": ["job"] }
+  ],
+  "connections": [
+    { "id": "use", "from": "user", "to": "page", "label": "brand name", "variant": "emphasis" },
+    { "id": "serve", "from": "site", "to": "page", "label": "page + Python + data" },
+    { "id": "ask", "from": "page", "to": "monitor", "label": "plan, score (Pyodide)", "variant": "emphasis" },
+    { "id": "live", "from": "page", "to": "sources", "label": "live fetch", "variant": "emphasis" },
+    { "id": "keep", "from": "page", "to": "cache", "label": "registers" },
+    { "id": "collect", "from": "job", "to": "monitor", "label": "plan, parse, score" },
+    { "id": "jobfetch", "from": "job", "to": "sources", "label": "+ Google News", "variant": "dashed" },
+    { "id": "save", "from": "job", "to": "history", "label": "writes" },
+    { "id": "pub", "from": "history", "to": "site", "label": "published with" }
+  ],
+  "cards": [
+    { "dot": "amber", "title": "Honest notes", "items": ["X is not included (paid API); paste posts into Score your own text", "English only; news is scored on the headline"] }
+  ]
+}

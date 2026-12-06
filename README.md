@@ -33,6 +33,17 @@ award…), and sums it all up.
 Combines three GeeksforGeeks Python projects: Twitter Sentiment Analysis, Scraping Reddit and Scrape Most
 Reviewed News.
 
+## How it fits together
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="docs/architecture/architecture-dark.svg">
+  <img src="docs/architecture/architecture-light.svg" alt="Brand Monitor architecture: a small business types a brand name on the web page served by GitHub Pages. The page asks monitor.py with VADER (in Pyodide) for search links, fetches GDELT, Reddit, Hacker News and Mastodon live from the browser, and sends the replies back to Python for mood scoring. Twice a day a GitHub Actions job runs collect.py for the watchlist with the same monitor.py, also reads Google News, and writes the mood history that is published with the site." width="640">
+</picture>
+
+The live check runs entirely in the visitor's browser. The twice-daily watchlist job uses the same `monitor.py` and keeps the history the page charts.
+Every box is linked to the code it describes in the [interactive version](https://frank-ncube-portfolio.vercel.app/architecture/brand-monitor.html).
+The diagram was made with [Archify](https://github.com/tt-a1i/archify) from `docs/architecture/architecture.archify.json`, checked against commit `619e95f`.
+
 ## Honest notes
 
 - **X (Twitter) is not included**: its API is paid. Mastodon is a free alternative, and you can paste X posts
