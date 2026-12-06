@@ -1,5 +1,5 @@
 {
- "updated": 1796567557,
+ "updated": 1796599712,
  "days": 7,
  "browser_sources": {
   "news": true,
@@ -12,12 +12,11 @@
   {
    "name": "Spotify",
    "slug": "spotify",
-   "updated": 1796567336,
+   "updated": 1796599540,
    "mood": 55,
    "verdict": "Liked",
-   "mentions": 176,
+   "mentions": 180,
    "trend": [
-    55,
     55,
     52,
     56,
@@ -36,18 +35,18 @@
     55,
     55,
     56,
+    55,
     55
    ]
   },
   {
    "name": "Netflix",
    "slug": "netflix",
-   "updated": 1796567371,
+   "updated": 1796599579,
    "mood": 55,
    "verdict": "Liked",
-   "mentions": 282,
+   "mentions": 278,
    "trend": [
-    53,
     54,
     53,
     55,
@@ -66,18 +65,18 @@
     55,
     55,
     54,
+    55,
     55
    ]
   },
   {
    "name": "Tesla",
    "slug": "tesla",
-   "updated": 1796567404,
+   "updated": 1796599610,
    "mood": 52,
    "verdict": "Mixed",
    "mentions": 205,
    "trend": [
-    51,
     51,
     51,
     51,
@@ -96,18 +95,18 @@
     51,
     52,
     53,
+    52,
     52
    ]
   },
   {
    "name": "Nike",
    "slug": "nike",
-   "updated": 1796567451,
-   "mood": 53,
+   "updated": 1796599644,
+   "mood": 52,
    "verdict": "Mixed",
-   "mentions": 114,
+   "mentions": 113,
    "trend": [
-    54,
     53,
     54,
     52,
@@ -126,18 +125,18 @@
     52,
     53,
     53,
-    53
+    53,
+    52
    ]
   },
   {
    "name": "Starbucks",
    "slug": "starbucks",
-   "updated": 1796567511,
+   "updated": 1796599687,
    "mood": 56,
    "verdict": "Liked",
-   "mentions": 163,
+   "mentions": 155,
    "trend": [
-    56,
     56,
     59,
     58,
@@ -156,18 +155,18 @@
     56,
     56,
     57,
+    56,
     56
    ]
   },
   {
    "name": "MTN",
    "slug": "mtn",
-   "updated": 1796567549,
-   "mood": 55,
-   "verdict": "Liked",
+   "updated": 1796599704,
+   "mood": 54,
+   "verdict": "Mixed",
    "mentions": 101,
    "trend": [
-    54,
     54,
     54,
     55,
@@ -186,7 +185,8 @@
     53,
     53,
     55,
-    55
+    55,
+    54
    ]
   }
  ]
