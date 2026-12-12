@@ -1,5 +1,5 @@
 {
- "updated": 1797026757,
+ "updated": 1797108770,
  "days": 7,
  "browser_sources": {
   "news": true,
@@ -12,12 +12,11 @@
   {
    "name": "Spotify",
    "slug": "spotify",
-   "updated": 1797026559,
+   "updated": 1797108571,
    "mood": 52,
    "verdict": "Mixed",
-   "mentions": 205,
+   "mentions": 198,
    "trend": [
-    56,
     56,
     56,
     56,
@@ -36,18 +35,18 @@
     56,
     53,
     53,
+    52,
     52
    ]
   },
   {
    "name": "Netflix",
    "slug": "netflix",
-   "updated": 1797026596,
+   "updated": 1797108605,
    "mood": 54,
    "verdict": "Mixed",
-   "mentions": 205,
+   "mentions": 192,
    "trend": [
-    55,
     56,
     55,
     53,
@@ -66,18 +65,18 @@
     54,
     54,
     52,
+    54,
     54
    ]
   },
   {
    "name": "Tesla",
    "slug": "tesla",
-   "updated": 1797026634,
-   "mood": 50,
+   "updated": 1797108641,
+   "mood": 51,
    "verdict": "Mixed",
-   "mentions": 202,
+   "mentions": 200,
    "trend": [
-    54,
     53,
     53,
     52,
@@ -96,18 +95,18 @@
     49,
     50,
     50,
-    50
+    50,
+    51
    ]
   },
   {
    "name": "Nike",
    "slug": "nike",
-   "updated": 1797026673,
-   "mood": 53,
+   "updated": 1797108674,
+   "mood": 51,
    "verdict": "Mixed",
-   "mentions": 108,
+   "mentions": 106,
    "trend": [
-    53,
     55,
     55,
     54,
@@ -126,18 +125,18 @@
     53,
     53,
     54,
-    53
+    53,
+    51
    ]
   },
   {
    "name": "Starbucks",
    "slug": "starbucks",
-   "updated": 1797026711,
+   "updated": 1797108728,
    "mood": 59,
    "verdict": "Liked",
-   "mentions": 117,
+   "mentions": 115,
    "trend": [
-    57,
     56,
     57,
     57,
@@ -156,18 +155,18 @@
     57,
     58,
     56,
+    59,
     59
    ]
   },
   {
    "name": "MTN",
    "slug": "mtn",
-   "updated": 1797026749,
-   "mood": 50,
+   "updated": 1797108762,
+   "mood": 47,
    "verdict": "Mixed",
    "mentions": 100,
    "trend": [
-    56,
     58,
     57,
     51,
@@ -186,7 +185,8 @@
     51,
     51,
     51,
-    50
+    50,
+    47
    ]
   }
  ]
