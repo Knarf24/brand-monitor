@@ -30,8 +30,9 @@ with [VADER](https://github.com/cjhutto/vaderSentiment) (a sentiment model made 
 in `vaderSentiment/`, MIT) plus business words it doesn't know (recall, lawsuit, outage, layoffs, soars,
 award…), and sums it all up.
 
-Combines three GeeksforGeeks Python projects: Twitter Sentiment Analysis, Scraping Reddit and Scrape Most
-Reviewed News.
+## Tools used
+
+Python (running in the browser with Pyodide), VADER sentiment scoring, public data from GDELT, Reddit, Hacker News, Mastodon and Google News, JavaScript, and GitHub Actions.
 
 ## How it fits together
 

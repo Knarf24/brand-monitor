@@ -15,8 +15,7 @@ What it does
                  and per day, the most praising and most critical mentions, what people praise and complain
                  about, and an early-warning note when complaints suddenly rise.
 
-Combines three GeeksforGeeks projects: Twitter Sentiment Analysis (VADER scoring), Scraping Reddit
-(reddit JSON) and Scrape Most Reviewed News (news headlines).
+Combines VADER sentiment scoring, Reddit search (reddit JSON) and news headlines.
 """
 
 import html
