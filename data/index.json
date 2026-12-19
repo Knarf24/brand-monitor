@@ -1,5 +1,5 @@
 {
- "updated": 1797677594,
+ "updated": 1797711668,
  "days": 7,
  "browser_sources": {
   "news": true,
@@ -12,12 +12,11 @@
   {
    "name": "Spotify",
    "slug": "spotify",
-   "updated": 1797677403,
+   "updated": 1797711488,
    "mood": 56,
    "verdict": "Liked",
-   "mentions": 205,
+   "mentions": 215,
    "trend": [
-    56,
     55,
     55,
     55,
@@ -35,6 +34,7 @@
     56,
     55,
     55,
+    56,
     56,
     56
    ]
@@ -42,12 +42,11 @@
   {
    "name": "Netflix",
    "slug": "netflix",
-   "updated": 1797677442,
-   "mood": 55,
-   "verdict": "Liked",
-   "mentions": 199,
+   "updated": 1797711524,
+   "mood": 54,
+   "verdict": "Mixed",
+   "mentions": 200,
    "trend": [
-    54,
     55,
     55,
     57,
@@ -66,18 +65,18 @@
     55,
     56,
     57,
-    55
+    55,
+    54
    ]
   },
   {
    "name": "Tesla",
    "slug": "tesla",
-   "updated": 1797677482,
-   "mood": 52,
+   "updated": 1797711561,
+   "mood": 53,
    "verdict": "Mixed",
-   "mentions": 213,
+   "mentions": 197,
    "trend": [
-    53,
     52,
     52,
     51,
@@ -96,19 +95,19 @@
     53,
     53,
     53,
-    52
+    52,
+    53
    ]
   },
   {
    "name": "Nike",
    "slug": "nike",
-   "updated": 1797677517,
-   "mood": 51,
+   "updated": 1797711579,
+   "mood": 50,
    "verdict": "Mixed",
-   "mentions": 109,
+   "mentions": 111,
    "trend": [
     53,
-    53,
     52,
     53,
     53,
@@ -126,18 +125,18 @@
     54,
     51,
     51,
-    51
+    51,
+    50
    ]
   },
   {
    "name": "Starbucks",
    "slug": "starbucks",
-   "updated": 1797677552,
+   "updated": 1797711620,
    "mood": 57,
    "verdict": "Liked",
-   "mentions": 119,
+   "mentions": 118,
    "trend": [
-    57,
     56,
     56,
     55,
@@ -156,18 +155,18 @@
     60,
     60,
     58,
+    57,
     57
    ]
   },
   {
    "name": "MTN",
    "slug": "mtn",
-   "updated": 1797677586,
-   "mood": 50,
+   "updated": 1797711660,
+   "mood": 51,
    "verdict": "Mixed",
    "mentions": 101,
    "trend": [
-    55,
     55,
     54,
     52,
@@ -186,7 +185,8 @@
     51,
     50,
     50,
-    50
+    50,
+    51
    ]
   }
  ]
