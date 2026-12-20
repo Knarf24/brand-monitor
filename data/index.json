@@ -1,5 +1,5 @@
 {
- "updated": 1797711668,
+ "updated": 1797764175,
  "days": 7,
  "browser_sources": {
   "news": true,
@@ -12,15 +12,14 @@
   {
    "name": "Spotify",
    "slug": "spotify",
-   "updated": 1797711488,
-   "mood": 56,
+   "updated": 1797764037,
+   "mood": 59,
    "verdict": "Liked",
-   "mentions": 215,
+   "mentions": 103,
    "trend": [
     55,
     55,
     55,
-    55,
     56,
     53,
     53,
@@ -36,18 +35,18 @@
     55,
     56,
     56,
-    56
+    56,
+    59
    ]
   },
   {
    "name": "Netflix",
    "slug": "netflix",
-   "updated": 1797711524,
-   "mood": 54,
-   "verdict": "Mixed",
-   "mentions": 200,
+   "updated": 1797764058,
+   "mood": 57,
+   "verdict": "Liked",
+   "mentions": 174,
    "trend": [
-    55,
     55,
     57,
     56,
@@ -66,18 +65,18 @@
     56,
     57,
     55,
-    54
+    54,
+    57
    ]
   },
   {
    "name": "Tesla",
    "slug": "tesla",
-   "updated": 1797711561,
-   "mood": 53,
+   "updated": 1797764091,
+   "mood": 52,
    "verdict": "Mixed",
-   "mentions": 197,
+   "mentions": 98,
    "trend": [
-    52,
     52,
     51,
     49,
@@ -96,18 +95,18 @@
     53,
     53,
     52,
-    53
+    53,
+    52
    ]
   },
   {
    "name": "Nike",
    "slug": "nike",
-   "updated": 1797711579,
-   "mood": 50,
-   "verdict": "Mixed",
-   "mentions": 111,
+   "updated": 1797764110,
+   "mood": 56,
+   "verdict": "Liked",
+   "mentions": 11,
    "trend": [
-    53,
     52,
     53,
     53,
@@ -126,18 +125,18 @@
     51,
     51,
     51,
-    50
+    50,
+    56
    ]
   },
   {
    "name": "Starbucks",
    "slug": "starbucks",
-   "updated": 1797711620,
-   "mood": 57,
+   "updated": 1797764148,
+   "mood": 56,
    "verdict": "Liked",
-   "mentions": 118,
+   "mentions": 19,
    "trend": [
-    56,
     56,
     55,
     57,
@@ -156,18 +155,18 @@
     60,
     58,
     57,
-    57
+    57,
+    56
    ]
   },
   {
    "name": "MTN",
    "slug": "mtn",
-   "updated": 1797711660,
-   "mood": 51,
-   "verdict": "Mixed",
-   "mentions": 101,
+   "updated": 1797764167,
+   "mood": 50,
+   "verdict": "Too few mentions to judge",
+   "mentions": 1,
    "trend": [
-    55,
     54,
     52,
     51,
@@ -186,7 +185,8 @@
     50,
     50,
     50,
-    51
+    51,
+    50
    ]
   }
  ]
