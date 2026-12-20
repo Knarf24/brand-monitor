@@ -1,5 +1,5 @@
 {
- "updated": 1797764175,
+ "updated": 1797799167,
  "days": 7,
  "browser_sources": {
   "news": true,
@@ -12,14 +12,13 @@
   {
    "name": "Spotify",
    "slug": "spotify",
-   "updated": 1797764037,
-   "mood": 59,
+   "updated": 1797798984,
+   "mood": 58,
    "verdict": "Liked",
-   "mentions": 103,
+   "mentions": 204,
    "trend": [
     55,
     55,
-    55,
     56,
     53,
     53,
@@ -36,18 +35,18 @@
     56,
     56,
     56,
-    59
+    59,
+    58
    ]
   },
   {
    "name": "Netflix",
    "slug": "netflix",
-   "updated": 1797764058,
-   "mood": 57,
+   "updated": 1797799022,
+   "mood": 55,
    "verdict": "Liked",
-   "mentions": 174,
+   "mentions": 203,
    "trend": [
-    55,
     57,
     56,
     54,
@@ -66,18 +65,18 @@
     57,
     55,
     54,
-    57
+    57,
+    55
    ]
   },
   {
    "name": "Tesla",
    "slug": "tesla",
-   "updated": 1797764091,
+   "updated": 1797799059,
    "mood": 52,
    "verdict": "Mixed",
-   "mentions": 98,
+   "mentions": 191,
    "trend": [
-    52,
     51,
     49,
     49,
@@ -96,18 +95,18 @@
     53,
     52,
     53,
+    52,
     52
    ]
   },
   {
    "name": "Nike",
    "slug": "nike",
-   "updated": 1797764110,
-   "mood": 56,
-   "verdict": "Liked",
-   "mentions": 11,
+   "updated": 1797799094,
+   "mood": 49,
+   "verdict": "Mixed",
+   "mentions": 112,
    "trend": [
-    52,
     53,
     53,
     53,
@@ -126,18 +125,18 @@
     51,
     51,
     50,
-    56
+    56,
+    49
    ]
   },
   {
    "name": "Starbucks",
    "slug": "starbucks",
-   "updated": 1797764148,
-   "mood": 56,
+   "updated": 1797799126,
+   "mood": 57,
    "verdict": "Liked",
-   "mentions": 19,
+   "mentions": 119,
    "trend": [
-    56,
     55,
     57,
     57,
@@ -156,18 +155,18 @@
     58,
     57,
     57,
-    56
+    56,
+    57
    ]
   },
   {
    "name": "MTN",
    "slug": "mtn",
-   "updated": 1797764167,
+   "updated": 1797799159,
    "mood": 50,
-   "verdict": "Too few mentions to judge",
-   "mentions": 1,
+   "verdict": "Mixed",
+   "mentions": 101,
    "trend": [
-    54,
     52,
     51,
     51,
@@ -186,6 +185,7 @@
     50,
     50,
     51,
+    50,
     50
    ]
   }
