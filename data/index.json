@@ -1,5 +1,5 @@
 {
- "updated": 1797858564,
+ "updated": 1797896478,
  "days": 7,
  "browser_sources": {
   "news": true,
@@ -12,12 +12,11 @@
   {
    "name": "Spotify",
    "slug": "spotify",
-   "updated": 1797858399,
+   "updated": 1797896282,
    "mood": 58,
    "verdict": "Liked",
-   "mentions": 208,
+   "mentions": 205,
    "trend": [
-    55,
     56,
     53,
     53,
@@ -36,18 +35,18 @@
     56,
     59,
     58,
+    58,
     58
    ]
   },
   {
    "name": "Netflix",
    "slug": "netflix",
-   "updated": 1797858437,
-   "mood": 56,
+   "updated": 1797896320,
+   "mood": 57,
    "verdict": "Liked",
    "mentions": 200,
    "trend": [
-    56,
     54,
     54,
     52,
@@ -66,18 +65,18 @@
     54,
     57,
     55,
-    56
+    56,
+    57
    ]
   },
   {
    "name": "Tesla",
    "slug": "tesla",
-   "updated": 1797858474,
-   "mood": 55,
-   "verdict": "Liked",
-   "mentions": 186,
+   "updated": 1797896359,
+   "mood": 52,
+   "verdict": "Mixed",
+   "mentions": 188,
    "trend": [
-    49,
     49,
     50,
     50,
@@ -96,18 +95,18 @@
     53,
     52,
     52,
-    55
+    55,
+    52
    ]
   },
   {
    "name": "Nike",
    "slug": "nike",
-   "updated": 1797858495,
-   "mood": 48,
+   "updated": 1797896394,
+   "mood": 50,
    "verdict": "Mixed",
-   "mentions": 112,
+   "mentions": 115,
    "trend": [
-    53,
     53,
     53,
     54,
@@ -126,18 +125,18 @@
     50,
     56,
     49,
-    48
+    48,
+    50
    ]
   },
   {
    "name": "Starbucks",
    "slug": "starbucks",
-   "updated": 1797858536,
-   "mood": 57,
+   "updated": 1797896418,
+   "mood": 56,
    "verdict": "Liked",
-   "mentions": 126,
+   "mentions": 129,
    "trend": [
-    57,
     57,
     58,
     56,
@@ -156,18 +155,18 @@
     57,
     56,
     57,
-    57
+    57,
+    56
    ]
   },
   {
    "name": "MTN",
    "slug": "mtn",
-   "updated": 1797858556,
+   "updated": 1797896470,
    "mood": 49,
    "verdict": "Mixed",
-   "mentions": 101,
+   "mentions": 102,
    "trend": [
-    51,
     51,
     51,
     51,
@@ -186,6 +185,7 @@
     51,
     50,
     50,
+    49,
     49
    ]
   }
