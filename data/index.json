@@ -1,5 +1,5 @@
 {
- "updated": 1797943794,
+ "updated": 1797977294,
  "days": 7,
  "browser_sources": {
   "news": true,
@@ -12,12 +12,11 @@
   {
    "name": "Spotify",
    "slug": "spotify",
-   "updated": 1797943578,
-   "mood": 57,
+   "updated": 1797977090,
+   "mood": 56,
    "verdict": "Liked",
-   "mentions": 203,
+   "mentions": 236,
    "trend": [
-    53,
     53,
     52,
     52,
@@ -36,18 +35,18 @@
     58,
     58,
     58,
-    57
+    57,
+    56
    ]
   },
   {
    "name": "Netflix",
    "slug": "netflix",
-   "updated": 1797943632,
+   "updated": 1797977130,
    "mood": 54,
    "verdict": "Mixed",
-   "mentions": 282,
+   "mentions": 283,
    "trend": [
-    54,
     52,
     54,
     54,
@@ -66,18 +65,18 @@
     55,
     56,
     57,
+    54,
     54
    ]
   },
   {
    "name": "Tesla",
    "slug": "tesla",
-   "updated": 1797943669,
-   "mood": 51,
+   "updated": 1797977170,
+   "mood": 49,
    "verdict": "Mixed",
-   "mentions": 192,
+   "mentions": 198,
    "trend": [
-    50,
     50,
     50,
     51,
@@ -96,18 +95,18 @@
     52,
     55,
     52,
-    51
+    51,
+    49
    ]
   },
   {
    "name": "Nike",
    "slug": "nike",
-   "updated": 1797943709,
+   "updated": 1797977207,
    "mood": 46,
    "verdict": "Mixed",
-   "mentions": 119,
+   "mentions": 125,
    "trend": [
-    53,
     54,
     53,
     51,
@@ -126,18 +125,18 @@
     49,
     48,
     50,
+    46,
     46
    ]
   },
   {
    "name": "Starbucks",
    "slug": "starbucks",
-   "updated": 1797943748,
-   "mood": 55,
-   "verdict": "Liked",
+   "updated": 1797977247,
+   "mood": 54,
+   "verdict": "Mixed",
    "mentions": 123,
    "trend": [
-    58,
     56,
     59,
     59,
@@ -156,18 +155,18 @@
     57,
     57,
     56,
-    55
+    55,
+    54
    ]
   },
   {
    "name": "MTN",
    "slug": "mtn",
-   "updated": 1797943786,
+   "updated": 1797977286,
    "mood": 49,
    "verdict": "Mixed",
    "mentions": 103,
    "trend": [
-    51,
     51,
     50,
     47,
@@ -184,6 +183,7 @@
     51,
     50,
     50,
+    49,
     49,
     49,
     49
