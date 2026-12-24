@@ -1,5 +1,5 @@
 {
- "updated": 1798063306,
+ "updated": 1798115824,
  "days": 7,
  "browser_sources": {
   "news": true,
@@ -12,12 +12,11 @@
   {
    "name": "Spotify",
    "slug": "spotify",
-   "updated": 1798063090,
-   "mood": 55,
+   "updated": 1798115620,
+   "mood": 56,
    "verdict": "Liked",
    "mentions": 237,
    "trend": [
-    52,
     52,
     52,
     53,
@@ -36,48 +35,48 @@
     57,
     56,
     56,
-    55
-   ]
-  },
-  {
-   "name": "Netflix",
-   "slug": "netflix",
-   "updated": 1798063127,
-   "mood": 56,
-   "verdict": "Liked",
-   "mentions": 195,
-   "trend": [
-    54,
-    54,
-    55,
-    55,
-    56,
-    54,
-    55,
-    55,
-    56,
-    57,
-    55,
-    54,
-    57,
-    55,
-    56,
-    57,
-    54,
-    54,
     55,
     56
    ]
   },
   {
+   "name": "Netflix",
+   "slug": "netflix",
+   "updated": 1798115659,
+   "mood": 57,
+   "verdict": "Liked",
+   "mentions": 176,
+   "trend": [
+    54,
+    55,
+    55,
+    56,
+    54,
+    55,
+    55,
+    56,
+    57,
+    55,
+    54,
+    57,
+    55,
+    56,
+    57,
+    54,
+    54,
+    55,
+    56,
+    57
+   ]
+  },
+  {
    "name": "Tesla",
    "slug": "tesla",
-   "updated": 1798063164,
-   "mood": 50,
+   "updated": 1798115698,
+   "mood": 49,
    "verdict": "Mixed",
    "mentions": 194,
    "trend": [
-    51,
     51,
     52,
     56,
@@ -96,18 +95,18 @@
     51,
     49,
     50,
-    50
+    50,
+    49
    ]
   },
   {
    "name": "Nike",
    "slug": "nike",
-   "updated": 1798063199,
-   "mood": 46,
+   "updated": 1798115739,
+   "mood": 47,
    "verdict": "Mixed",
-   "mentions": 129,
+   "mentions": 134,
    "trend": [
-    51,
     51,
     52,
     53,
@@ -126,18 +125,18 @@
     46,
     46,
     46,
-    46
+    46,
+    47
    ]
   },
   {
    "name": "Starbucks",
    "slug": "starbucks",
-   "updated": 1798063251,
-   "mood": 54,
+   "updated": 1798115778,
+   "mood": 53,
    "verdict": "Mixed",
    "mentions": 121,
    "trend": [
-    59,
     60,
     61,
     60,
@@ -156,18 +155,18 @@
     55,
     54,
     54,
-    54
+    54,
+    53
    ]
   },
   {
    "name": "MTN",
    "slug": "mtn",
-   "updated": 1798063298,
-   "mood": 51,
+   "updated": 1798115816,
+   "mood": 50,
    "verdict": "Mixed",
    "mentions": 103,
    "trend": [
-    47,
     49,
     51,
     49,
@@ -186,7 +185,8 @@
     49,
     49,
     50,
-    51
+    51,
+    50
    ]
   }
  ]
